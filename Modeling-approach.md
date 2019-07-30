@@ -12,4 +12,4 @@ Domain-driven design is predicated on the following goals:
 
 ### Layers
 
-[![License: MIT](https://i.ibb.co/vwLp4X4/Untitled-Diagram-1.png)]()
+[![License: DDD](https://i.ibb.co/3v6FZm7/Screenshot-8.png)]()
