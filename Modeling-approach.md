@@ -13,3 +13,27 @@ Domain-driven design is predicated on the following goals:
 ### Project Layers
 
 [![License: DDD](https://i.ibb.co/3v6FZm7/Screenshot-8.png)]()
+
+<ul>
+  <li>Presentation
+ <ul>
+      <li>WEBAPI</li>
+      <li>MVC</li>
+      <li>BLAZOR</li>
+    </ul>
+</li>
+  <li>Bootstrap
+      <ul>
+    </ul>
+  </li>
+</ul>
+
+### Bootstrap Layers
+
+
+
+
+
+
+
+
