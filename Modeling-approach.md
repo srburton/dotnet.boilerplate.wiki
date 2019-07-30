@@ -26,9 +26,6 @@ Domain-driven design is predicated on the following goals:
 * Infra 
 
 
-### Bootstrap Layers
-
-
 
 
 
