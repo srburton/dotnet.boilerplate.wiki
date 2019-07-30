@@ -12,8 +12,7 @@ Domain-driven design is predicated on the following goals:
 
 ### Project Layers
 
-[![License: DDD](https://i.ibb.co/3v6FZm7/Screenshot-8.png)]()
-
+![](https://i.ibb.co/tQt5C5F/Screenshot-10.png)
 
 * Presentation
 
