@@ -1,63 +1,80 @@
 In software engineering, inversion of control (IoC) is a programming principle. IoC inverts the flow of control as compared to traditional control flow. In IoC, custom-written portions of a computer program receive the flow of control from a generic framework. A software architecture with this design inverts control as compared to traditional procedural programming: in traditional programming, the custom code that expresses the purpose of the program calls into reusable libraries to take care of generic tasks, but with inversion of control, it is the framework that calls into the custom, or task-specific, code. [wikipedia IOC.](https://en.wikipedia.org/wiki/Inversion_of_control)
 
-
 ## Attributes
 
+#### Scoped
+
 ```cSharp
-
 [Scoped]
-[Singleton]
-[Transient]
+public class Example1
+```
 
+#### Singleton
+
+```cSharp
+[Singleton]
+public class Example2
+```
+
+#### Transient
+
+```cSharp
+[Transient]
+public class Example3
 ```
 
 ## Inheritance
 
+#### IService
+
 ```cSharp
-IService<T>
-IApplication<T>
-IRepository<T>
-IScoped<T>
-ISingleton<T>
-ITransient<T>
+public class Example4 : IService<T> {}
 ```
 
-## Examples
-
+#### IApplication
 
 ```cSharp
+public class Example5 : IApplication<T> {}
+```
 
-//IService alias (trasient)
-public class Example1 : IService<Example1> { }
+#### IRepository
 
-//IApplication alias (trasient)
-public class Example2 : IApplication<Example2> { }
+```cSharp
+public class Example6 : IRepository<T> {}
+```
 
-//IRepository alias (trasient)
-public class Example3 : IRepository<Example3> { }
+#### IScoped
 
-public class Example4 : IScoped<Example4> { }
+```cSharp
+public class Example7 : IScoped<T> {}
+```
 
-public class Example5 : ISingleton<Example5> { }
+#### ISingleton
 
-public class Example6 : ITransient<Example6> { }
+```cSharp
+public class Example8 : ISingleton<T> {}
+```
 
-[Scoped]
-public class Example7 { }
+#### ITransient
 
-[Singleton]
-public class Example8 { }
+```cSharp
+public class Example9 : ITransient<T> {}
+```
 
-[Transient]
-public class Example9 { }
+## Injection
+
+```cSharp
 
 public class Example10
 {
     readonly Example1 _example1;
+    readonly Example4 _example4;
 
-    public Example10(IService<Example1> example1)
+    public Example10(Example1 example1,
+                     IService<Example4> example4)
     {
         _example1 = (Example1)example1;
+        _example4 = (Example4)example4;
     }
 }
 
