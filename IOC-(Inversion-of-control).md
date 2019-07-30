@@ -24,7 +24,6 @@ ITransient<T>
 
 ## Examples
 
-###### Container register 
 
 ```cSharp
 
@@ -51,12 +50,6 @@ public class Example8 { }
 
 [Transient]
 public class Example9 { }
-
-```
-
-###### Injection 
-
-```cSharp
 
 public class Example10
 {
